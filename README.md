@@ -43,7 +43,7 @@ Cells cut off by the image border are counted but left out of the area statistic
 
 
 Images:
-![Analysis summary](results/analysis_overview.png)
+![Analysis summary](results/analysis_summary.png)
 ![Validation](results/validation.png)
 
 ## Limitations
